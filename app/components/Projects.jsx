@@ -4,18 +4,18 @@ import ProjectCard from "./ProjectCard";
 
 const projects = [
   {
-    title: "Cinema Booking App",
-    description: "A web app to book movie tickets, built with React and Tailwind.",
+    title: "Cinema Website",
+    description: "A modern portfolio using React and Tailwind.",
     image: "/projects/project1.png",
   },
   {
-    title: "Portfolio Website",
-    description: "My personal portfolio showcasing projects and skills.",
+    title: "Website Portfolio",
+    description: "A simple website portfolio of mine.",
     image: "/projects/project2.png",
   },
   {
-    title: "To-do List",
-    description: "Simple To-do list project.",
+    title: "To-do App",
+    description: "A simple Todo app.",
     image: "/projects/project3.png",
   },
 ];
@@ -24,18 +24,16 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="py-20 flex flex-col justify-center items-center px-4 text-center bg-gradient-to-b from-[var(--bg)] to-[var(--card)] dark:from-gray-900 dark:to-gray-800 transition-colors"
-      style={{ color: "var(--muted)" }}
+      className="py-20 px-4 flex flex-col items-center text-center bg-gradient-to-b from-[var(--card)] to-[var(--bg)] dark:from-gray-800 dark:to-gray-900 transition-colors"
     >
-      <h2 className="text-3xl font-bold mb-10">Projects</h2>
-
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
-        {projects.map((project, idx) => (
+      <h2 className="text-4xl font-bold mb-12">Projects</h2>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {projects.map((p) => (
           <ProjectCard
-            key={idx}
-            title={project.title}
-            description={project.description}
-            image={project.image}
+            key={p.title}
+            title={p.title}
+            description={p.description}
+            image={p.image}
           />
         ))}
       </div>

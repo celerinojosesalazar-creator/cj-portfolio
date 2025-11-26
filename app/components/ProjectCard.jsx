@@ -3,8 +3,7 @@
 export default function ProjectCard({ title, description, image }) {
   return (
     <div
-      className="p-6 rounded-xl shadow-2xl w-80 flex flex-col items-center transition-transform hover:scale-105"
-      style={{ backgroundColor: "var(--card)", color: "var(--muted)" }}
+      className="p-6 rounded-xl shadow-2xl w-80 flex flex-col items-center transition-transform hover:scale-105 bg-[var(--card)] dark:bg-gray-800 text-[var(--muted)]"
     >
       {image && (
         <img

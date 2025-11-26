@@ -2,11 +2,11 @@
 
 export default function Footer() {
   return (
-    <footer
-      className="w-full py-10 px-6 bg-card dark:bg-gray-900 text-muted dark:text-gray-300
-                 transition-colors text-center"
-    >
-      <p>© 2025 CJ Portfolio. All rights reserved.</p>
+    <footer className="py-8 bg-card dark:bg-gray-800 text-muted transition-colors">
+      <div className="max-w-7xl mx-auto flex justify-center space-x-6">
+        <a href="https://github.com/celerinojosesalazar-creator" target="_blank" rel="noreferrer" className="hover:text-accent transition">GitHub</a>
+      </div>
+      <p className="text-center mt-4 text-sm">&copy; {new Date().getFullYear()} CJ. All rights reserved.</p>
     </footer>
   );
 }
